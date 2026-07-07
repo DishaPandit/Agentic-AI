@@ -1,0 +1,4 @@
+GPT - Generative Pre-trained Transformer
+Transformer - neural network model which iS tech behind LLMs
+Token - little pieces of text, little patches of image, or chunks of sound
+Vector - each token is associated to vector which is a list of number that is meant to encode the token
